@@ -17,6 +17,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.practicumexam.ui.theme.PracticumExamTheme
 import androidx.compose.ui.text.font.FontWeight
 import android.R.attr.value
+import android.content.Intent
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.size
@@ -44,7 +45,14 @@ class SplashScreen : ComponentActivity() {
                     horizontalAlignment=Alignment.CenterHorizontally, //this is going to center the composables horizontally
                     verticalArrangement = Arrangement.Center  )
                 {
-
+                    Text(text = "Welcome")
+                    Button(onClick = {
+                        var start = Intent(this@SplashScreen, MainActivity::class.java)
+                        startActivity(start)
+                    })
+                    {
+                        Text("Start") // Text of the button to be "Start"
+                    }
                 }
             }
         }

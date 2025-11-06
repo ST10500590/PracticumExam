@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">PracticumExam</string>
     <string name="title_activity_splash_screen">SplashScreen</string>
+    <string name="title_activity_detailed_view_screen">DetailedViewScreen</string>
 </resources>

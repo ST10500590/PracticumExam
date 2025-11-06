@@ -12,6 +12,11 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PracticumExam">
         <activity
+            android:name=".DetailedViewScreen"
+            android:exported="false"
+            android:label="@string/title_activity_detailed_view_screen"
+            android:theme="@style/Theme.PracticumExam" />
+        <activity
             android:name=".SplashScreen"
             android:exported="false"
             android:label="@string/title_activity_splash_screen"
